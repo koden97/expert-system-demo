@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberDiagnose | Expert System</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Icons (Optional purely for aesthetics) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <h1 class="logo"><i class="fas fa-microchip"></i> CyberDiagnose</h1>
+    </header>
+
+    <div id="app-container">
+        
+        <!-- Screen 1: Start -->
+        <div id="start-screen" class="screen active">
+            <h2>Computer Troubleshooting Expert System</h2>
+            <p class="sub-text">AI-powered diagnostics for common hardware and software issues.</p>
+            <div style="font-size: 4rem; color: #e94560; margin-bottom: 20px;">
+                <i class="fas fa-robot"></i>
+            </div>
+            <button class="primary-btn" onclick="startDiagnostics()">Start Diagnostics</button>
+        </div>
+
+        <!-- Screen 2: Question -->
+        <div id="question-screen" class="screen">
+            <h2 id="question-text">Question goes here...</h2>
+            <p class="sub-text">Select the option that best matches your situation</p>
+            <div id="options-grid" class="options-grid">
+                <!-- Buttons injected by JS -->
+            </div>
+        </div>
+
+        <!-- Screen 3: Result -->
+        <div id="result-screen" class="screen">
+            <h2>Diagnosis Complete</h2>
+            <p class="sub-text">Based on your answers, here is the recommendation:</p>
+            
+            <div class="result-box">
+                <h3><i class="fas fa-check-circle"></i> Recommendation</h3>
+                <p id="result-text">Result text goes here...</p>
+            </div>
+
+            <button class="primary-btn" onclick="resetApp()">Restart</button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
